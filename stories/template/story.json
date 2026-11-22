@@ -3,7 +3,7 @@
   "id": "guiqi-zhongyi-entertainment-phone",
   "title": "归期的手机：热搜之外",
   "description": "娱乐圈背景的互动捡手机故事。归期是追星浓度很高、嘴硬又爱漂亮的女孩，钟意是她最亲近的闺蜜。狼团与红团成员的工作、微博热搜、粉丝讨论和朋友间的日常交织在一起；王者荣耀只是归期和钟意偶尔开黑的爱好。归期与匿名网友F有长期私聊，双方都不知道对方的真实身份；F误以为归期是男生。故事开场不揭露F的真实身份，相关信息只通过手机内容逐步呈现。",
-  "revision": 11,
+  "revision": 12,
   "phone": {
     "owner": "双小钧",
     "date": "2026-06-28",
@@ -327,6 +327,70 @@
           "senderId": "owner",
           "time": "18:12",
           "kind": "text"
+        },
+        {
+          "id": "w17",
+          "title": "",
+          "body": "你先别刷评论了，我把那条热搜链接发你了，完整版看完再骂。",
+          "senderId": "zhongyi",
+          "time": "18:13",
+          "kind": "text"
+        },
+        {
+          "id": "w18",
+          "title": "",
+          "body": "我没骂，我只是把营销号主页点进去了。",
+          "senderId": "owner",
+          "time": "18:13",
+          "kind": "text"
+        },
+        {
+          "id": "w19",
+          "title": "",
+          "body": "你这叫视奸。",
+          "senderId": "zhongyi",
+          "time": "18:14",
+          "kind": "text"
+        },
+        {
+          "id": "w20",
+          "title": "",
+          "body": "我这是做舆情研究。",
+          "senderId": "owner",
+          "time": "18:14",
+          "kind": "text"
+        },
+        {
+          "id": "w21",
+          "title": "",
+          "body": "好好好，双小钧老师。那你把外套穿上，晚上降温。",
+          "senderId": "zhongyi",
+          "time": "18:15",
+          "kind": "text"
+        },
+        {
+          "id": "w22",
+          "title": "",
+          "body": "你怎么跟我妈一样。",
+          "senderId": "owner",
+          "time": "18:15",
+          "kind": "text"
+        },
+        {
+          "id": "w23",
+          "title": "",
+          "body": "因为你真的很不会照顾自己。还有，明天陪我去看比赛。",
+          "senderId": "zhongyi",
+          "time": "18:16",
+          "kind": "text"
+        },
+        {
+          "id": "w24",
+          "title": "",
+          "body": "去去去。你负责抢票，我负责带相机。",
+          "senderId": "owner",
+          "time": "18:16",
+          "kind": "text"
         }
       ]
     },
@@ -630,6 +694,102 @@
           "senderId": "online-f",
           "time": "01:06",
           "kind": "text"
+        },
+        {
+          "id": "f17",
+          "title": "",
+          "body": "你今天又把那条采访看了几遍？",
+          "senderId": "online-f",
+          "time": "01:02",
+          "kind": "text"
+        },
+        {
+          "id": "f18",
+          "title": "",
+          "body": "三遍。",
+          "senderId": "owner",
+          "time": "01:03",
+          "kind": "text"
+        },
+        {
+          "id": "f19",
+          "title": "",
+          "body": "不是说不喜欢看别人吵架吗？",
+          "senderId": "online-f",
+          "time": "01:03",
+          "kind": "text"
+        },
+        {
+          "id": "f20",
+          "title": "",
+          "body": "我是不喜欢断章取义。她明明什么都没做错。",
+          "senderId": "owner",
+          "time": "01:04",
+          "kind": "text"
+        },
+        {
+          "id": "f21",
+          "title": "",
+          "body": "你挺护着她。",
+          "senderId": "online-f",
+          "time": "01:05",
+          "kind": "text"
+        },
+        {
+          "id": "f22",
+          "title": "",
+          "body": "那当然，我喜欢她很久了。",
+          "senderId": "owner",
+          "time": "01:05",
+          "kind": "text"
+        },
+        {
+          "id": "f23",
+          "title": "",
+          "body": "你每次说起她，语气都不一样。",
+          "senderId": "online-f",
+          "time": "01:06",
+          "kind": "text"
+        },
+        {
+          "id": "f24",
+          "title": "",
+          "body": "你少分析我。你今天怎么也这么晚？",
+          "senderId": "owner",
+          "time": "01:07",
+          "kind": "text"
+        },
+        {
+          "id": "f25",
+          "title": "",
+          "body": "刚结束工作。看到你还在线，就问一句。",
+          "senderId": "online-f",
+          "time": "01:08",
+          "kind": "text"
+        },
+        {
+          "id": "f26",
+          "title": "",
+          "body": "你不是说最近要出差？",
+          "senderId": "owner",
+          "time": "01:08",
+          "kind": "text"
+        },
+        {
+          "id": "f27",
+          "title": "",
+          "body": "临时改了行程。早点睡，别等消息。",
+          "senderId": "online-f",
+          "time": "01:09",
+          "kind": "text"
+        },
+        {
+          "id": "f28",
+          "title": "",
+          "body": "谁等你了！我只是刚好没睡。",
+          "senderId": "owner",
+          "time": "01:09",
+          "kind": "text"
         }
       ]
     },
@@ -885,6 +1045,46 @@
           "senderId": "liweizi",
           "time": "09:23",
           "kind": "text"
+        },
+        {
+          "id": "mom06",
+          "title": "",
+          "body": "你上次说喜欢的那条裙子，我看见打折了。链接发你。",
+          "senderId": "liweizi",
+          "time": "21:16",
+          "kind": "text"
+        },
+        {
+          "id": "mom07",
+          "title": "",
+          "body": "你怎么还记得啊。",
+          "senderId": "owner",
+          "time": "21:18",
+          "kind": "text"
+        },
+        {
+          "id": "mom08",
+          "title": "",
+          "body": "你喜欢的东西，我怎么会不记得。只是你爸那边……",
+          "senderId": "liweizi",
+          "time": "21:19",
+          "kind": "text"
+        },
+        {
+          "id": "mom09",
+          "title": "",
+          "body": "妈，今天先不说他，好不好。",
+          "senderId": "owner",
+          "time": "21:20",
+          "kind": "text"
+        },
+        {
+          "id": "mom10",
+          "title": "",
+          "body": "好。那你记得吃饭，别总拿咖啡当晚餐。",
+          "senderId": "liweizi",
+          "time": "21:21",
+          "kind": "text"
         }
       ]
     },
@@ -943,6 +1143,54 @@
           "body": "哪里不一样，你说。",
           "senderId": "owner",
           "time": "08:14",
+          "kind": "text"
+        },
+        {
+          "id": "dad07",
+          "title": "",
+          "body": "你妈今天问我你最近是不是又没好好吃饭。",
+          "senderId": "caiyouqi",
+          "time": "20:42",
+          "kind": "text"
+        },
+        {
+          "id": "dad08",
+          "title": "",
+          "body": "她怎么不自己问我。",
+          "senderId": "owner",
+          "time": "20:43",
+          "kind": "text"
+        },
+        {
+          "id": "dad09",
+          "title": "",
+          "body": "她怕你不回。",
+          "senderId": "caiyouqi",
+          "time": "20:43",
+          "kind": "text"
+        },
+        {
+          "id": "dad10",
+          "title": "",
+          "body": "那你呢，你就不怕我不回？",
+          "senderId": "owner",
+          "time": "20:44",
+          "kind": "text"
+        },
+        {
+          "id": "dad11",
+          "title": "",
+          "body": "怕。所以我才一直在等你愿意跟我说话。",
+          "senderId": "caiyouqi",
+          "time": "20:46",
+          "kind": "text"
+        },
+        {
+          "id": "dad12",
+          "title": "",
+          "body": "爸，我不是不想理你。我只是有时候不知道该怎么面对。",
+          "senderId": "owner",
+          "time": "20:48",
           "kind": "text"
         }
       ]
@@ -1295,6 +1543,54 @@
           "body": "我已经开房间了，快进。",
           "senderId": "zhongyi",
           "time": "19:45",
+          "kind": "text"
+        },
+        {
+          "id": "kd07",
+          "title": "",
+          "body": "你刚才那个闪现是想闪到泉水里吗？",
+          "senderId": "zhongyi",
+          "time": "23:42",
+          "kind": "text"
+        },
+        {
+          "id": "kd08",
+          "title": "",
+          "body": "我那叫战略性撤退。",
+          "senderId": "owner",
+          "time": "23:42",
+          "kind": "text"
+        },
+        {
+          "id": "kd09",
+          "title": "",
+          "body": "战绩 1/7/3 的战略家。",
+          "senderId": "xiaoman",
+          "time": "23:43",
+          "kind": "text"
+        },
+        {
+          "id": "kd10",
+          "title": "",
+          "body": "小满你闭麦！你 0/8/2！",
+          "senderId": "owner",
+          "time": "23:43",
+          "kind": "text"
+        },
+        {
+          "id": "kd11",
+          "title": "",
+          "body": "别吵了，下一把我玩辅助。归期你别单走。",
+          "senderId": "zhongyi",
+          "time": "23:44",
+          "kind": "text"
+        },
+        {
+          "id": "kd12",
+          "title": "",
+          "body": "知道啦。你们两个保护我，我负责漂亮。",
+          "senderId": "owner",
+          "time": "23:44",
           "kind": "text"
         }
       ]
@@ -1684,6 +1980,54 @@
           "body": "兄弟，听她的，先睡。",
           "senderId": "online-f",
           "time": "01:10",
+          "kind": "text"
+        },
+        {
+          "id": "ns09",
+          "title": "",
+          "body": "你怎么还没睡？",
+          "senderId": "online-f",
+          "time": "01:16",
+          "kind": "text"
+        },
+        {
+          "id": "ns10",
+          "title": "",
+          "body": "刚看完一个视频。你呢？",
+          "senderId": "owner",
+          "time": "01:17",
+          "kind": "text"
+        },
+        {
+          "id": "ns11",
+          "title": "",
+          "body": "刚到住处。今天有点累。",
+          "senderId": "online-f",
+          "time": "01:18",
+          "kind": "text"
+        },
+        {
+          "id": "ns12",
+          "title": "",
+          "body": "那你早点休息啊，别总是劝我自己不做到。",
+          "senderId": "owner",
+          "time": "01:18",
+          "kind": "text"
+        },
+        {
+          "id": "ns13",
+          "title": "",
+          "body": "被你发现了。晚安，兄弟。",
+          "senderId": "online-f",
+          "time": "01:19",
+          "kind": "text"
+        },
+        {
+          "id": "ns14",
+          "title": "",
+          "body": "……我真的不是你兄弟。",
+          "senderId": "owner",
+          "time": "01:19",
           "kind": "text"
         }
       ]
